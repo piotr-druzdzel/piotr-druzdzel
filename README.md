@@ -15,17 +15,29 @@ Lisp turns one text file into a complete aircraft with a sized tail, drawings an
 A service on FastAPI, PostgreSQL and Docker that trains itself again and releases a model only if it is better by more than noise.
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/piotr-druzdzel/PySpark-NYC-Congestion-Pricing"><img src="images/taxi.png" alt="Line chart: speed of trips in the charged area of New York from 2023 to 2026 against 16 other parts of the city"></a><br>
+<b><a href="https://github.com/piotr-druzdzel/PySpark-NYC-Congestion-Pricing">Did a toll make New York faster?</a></b><br>
+1.09 billion taxi and app trips, compared in PySpark: 3.6% ahead of the rest of the city in early 2025, 3.0% behind since July 2026.
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/piotr-druzdzel/Deep-Learning-CNN"><img src="images/cnn.png" alt="Two chest X-rays with the regions that decided the answer"></a><br>
 <b><a href="https://github.com/piotr-druzdzel/Deep-Learning-CNN">What does an X-ray network learn?</a></b><br>
 The classic COVID-19 setup still scores 95% with the lungs blacked out. An honest one, inside one hospital, gets 74%.
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/piotr-druzdzel/Wing-Design-Optimization-TU-Delft"><img src="images/wing.png" alt="The reference wing in grey and the optimised wing in blue"></a><br>
 <b><a href="https://github.com/piotr-druzdzel/Wing-Design-Optimization-TU-Delft">A wing that needs 13% less fuel</a></b><br>
 Aerodynamics, structures and performance of an airliner wing in one optimisation: 45 variables, two minutes on a laptop.
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/piotr-druzdzel/Bash-Weather-Forecast-Accuracy"><img src="images/weather.png" alt="Line chart: the error of a weather forecast by days ahead"></a><br>
+<b><a href="https://github.com/piotr-druzdzel/Bash-Weather-Forecast-Accuracy">How far ahead is a forecast any good?</a></b><br>
+Five weather models against the thermometers of 12 airports. From the download to the charts it is all Bash and awk.
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/piotr-druzdzel/ETL-Property-Data-Pipeline"><img src="images/etl.png" alt="Table of wrong lines and how each was repaired or flagged"></a><br>
 <b><a href="https://github.com/piotr-druzdzel/ETL-Property-Data-Pipeline">Four messy deliveries, one register</a></b><br>
@@ -36,13 +48,13 @@ Of 104,403 wrong values, 88% are put right and 10% are marked. None of the 4.6 m
 <b><a href="https://github.com/piotr-druzdzel/PII-Redaction-for-PDF">Personal data, really removed</a></b><br>
 Rules and open models find names, addresses and numbers in PDF files. Then the tool tries to read them again.
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/piotr-druzdzel/Data-Engineering-in-Cybersecurity"><img src="images/cyber.png" alt="Bar chart: what each public feed contributes"></a><br>
 <b><a href="https://github.com/piotr-druzdzel/Data-Engineering-in-Cybersecurity">Blocklists that fail quietly</a></b><br>
 A pipeline for feeds of harmful domains: 209,057 indicators in one model, and an alert when a list breaks or goes stale.
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/piotr-druzdzel/Semi-Supervised-Regression-with-Bus-Data"><img src="images/bus.png" alt="The power of a bus over twelve minutes, measured and estimated"></a><br>
 <b><a href="https://github.com/piotr-druzdzel/Semi-Supervised-Regression-with-Bus-Data">Four days with a meter are enough</a></b><br>
@@ -53,27 +65,20 @@ A physical model with a learned correction then estimates the energy of any othe
 <b><a href="https://github.com/piotr-druzdzel/Retrieval-Based-Chat-Bot">A chatbot that can say “I don’t know”</a></b><br>
 It answers HR questions in Polish from an approved base. 4% of its direct answers are wrong; without the right to pass it would be 44%.
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/piotr-druzdzel/Graphs-for-Household-Devices"><img src="images/graphs.png" alt="Two graphs: one day of shared addresses, and the households found in four weeks"></a><br>
 <b><a href="https://github.com/piotr-druzdzel/Graphs-for-Household-Devices">Which devices live in the same home?</a></b><br>
 A graph of cookies and addresses from a simulated town, where the truth is known: 95% of the links it makes are right.
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/piotr-druzdzel/Spotify-Data-Engineering-and-Analysis"><img src="images/spotify.png" alt="Heat map of listening by weekday and hour"></a><br>
-<b><a href="https://github.com/piotr-druzdzel/Spotify-Data-Engineering-and-Analysis">My winter in music</a></b><br>
-An hourly pipeline for my listening history: untouched raw files, a DuckDB warehouse, 13 quality checks and a report.
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/piotr-druzdzel/IBM-Data-Engineering-Certificate-ETL"><img src="images/ibm.png" alt="Ranking of the ten largest banks from 2012 to 2025"></a><br>
-<b><a href="https://github.com/piotr-druzdzel/IBM-Data-Engineering-Certificate-ETL">The largest banks, 2012 to 2025</a></b><br>
-From pinned Wikipedia revisions and ECB rates to SQL: China’s share of the top twenty grew from 21% to 49%.
-</td>
 </tr>
 </table>
 
 ## More projects
+
+**Data engineering**
+
+- [My winter in music](https://github.com/piotr-druzdzel/Spotify-Data-Engineering-and-Analysis): an hourly pipeline for my listening history, with a DuckDB warehouse and 13 quality checks
+- [The largest banks, 2012 to 2025](https://github.com/piotr-druzdzel/IBM-Data-Engineering-Certificate-ETL): from pinned Wikipedia revisions and ECB rates to SQL
 
 **Machine learning**
 
